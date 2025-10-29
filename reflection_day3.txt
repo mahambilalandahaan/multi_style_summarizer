@@ -1,0 +1,5 @@
+
+✅ Week 10 – Day 3 Summary:
+- Added short/medium/long length control.
+- Practiced summarizing in 3 styles using Mistral model via OpenRouter.
+- Logged results and visualized token usage.
